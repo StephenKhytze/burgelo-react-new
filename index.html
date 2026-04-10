@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://kit.fontawesome.com/a6726e13c6.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>Burgelo</title>
+    <link rel="icon" type="image/x-icon" href="/dist/img/favicon.png" />
+    <link rel="stylesheet" href="../src/output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Alfa+Slab+One&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
+    <script type="module">
+        // import {tns} from './src/tiny-slider.js';
+
+        var tab1_slider = tns({
+          container: '#tab-1-content',
+          items: 2,
+          slideBy: 'page',
+          autoplay: false,
+          loop: false,
+          slideBy: 2,
+          controls: false,
+          navContainer: '#tab-1-slider-nav',
+          navAsThumbnails: false,
+          disable: true,
+          responsive: {
+            768: {
+              disable: false,
+            },
+            900: {
+              disable: true,
+            }
+          }
+        });
+        var tab3_slider = tns({
+          container: '#tab-3-content',
+          items: 2,
+          slideBy: 'page',
+          autoplay: false,
+          loop: false,
+          slideBy: 2,
+          controls: false,
+          navContainer: '#tab-3-slider-nav',
+          navAsThumbnails: false,
+          disable: true,
+          responsive: {
+            768: {
+              disable: false,
+            },
+            900: {
+              disable: true,
+            }
+          }
+        });
+    </script>
+  </body>
+</html>
