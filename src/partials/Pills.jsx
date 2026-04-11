@@ -1,10 +1,11 @@
 import React from "react";
 
-function Pills({ label = "Active", bgc = "bg-green-800" }) {
+function Pills({ label = ""}) {
   return (
     <span
-      className={`${bgc} text-[10px]
-      text-center rounded-full py-1 px-3 text-white`}
+      className={`text-[10px] text-center rounded-full py-1 px-3 text-white
+      ${label === "Active" ? "bg-green-400" : "bg-gray-600"}
+        `}
     >
       {label}
     </span>

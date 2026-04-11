@@ -1,4 +1,5 @@
 import React from 'react'
+import { menuData } from '../DashboardComponents/DashboardMenu/dashboarddata'
 
 
 const Menu = () => {
@@ -18,17 +19,20 @@ const Menu = () => {
           <div className="menu__content relative transition-all ease-in-out duration-100">
 
             <div id="tab-1-content" className="menu__content__item active">
-              <div className="menu__item burger" id="burger-1">
-                <a href="javascript:void(0)" className="img-food"><img src="/Bbq-burger_01-300x300.png" alt="" /></a>
-                <div className="menu__item__text">
-                  <a href="javascript:void(0)" className="name-food"><h4>BBQ Burger</h4></a>
-                  <h3>$4.00 - $5.00</h3>
-                  <p>Pork, jowl salami andouille porchetta shankle chuck brisket ham hock...</p>
-                  <a href="" className="btn bg--primary add-to-cart menu"><i className="fa-solid fa-wrench"></i>SELECT OPTIONS</a>
+              {menuData.filter(item => item.category === "burger").map((menuD) => (
+                <div className={`menu__item ${menuD.category}`} id="burger-1">
+                  <a href="javascript:void(0)" className="img-food"><img src={`${menuD.image}`} alt="" /></a>
+                  <div className="menu__item__text">
+                    <a href="javascript:void(0)" className="name-food"><h4>{menuD.name}</h4></a>
+                    <h3>{menuD.price}</h3>
+                    <p>{menuD.description}</p>
+                    <a href="" className="btn bg--primary add-to-cart menu"><i className="fa-solid fa-wrench"></i>SELECT OPTIONS</a>
+                  </div>
                 </div>
-              </div>
+              ))}
+              
 
-              <div className="menu__item burger" id="burger-2">
+              {/* <div className="menu__item burger" id="burger-2">
                 <a href="javascript:void(0)" className="img-food"><img src="/Turkey-Burgers_01-300x300.webp" alt="" /></a>
                 <div className="menu__item__text">
                   <a href="javascript:void(0)" className="name-food"><h4>Turkey Burgers</h4></a>
@@ -46,7 +50,7 @@ const Menu = () => {
                   <p>Pork, jowl salami andouille porchetta shankle chuck brisket ham hock...</p>
                   <a href="" className="btn bg--primary add-to-cart menu"><i className="fa-solid fa-cart-shopping"></i>ADD TO CART</a>
                 </div>
-              </div>
+              </div> */}
             </div>
             <div id="tab-1-content-nav" className="slider__nav__container active">
                 <div id="tab-1-slider-nav" className="tns-nav">
@@ -55,7 +59,7 @@ const Menu = () => {
                 </div>
             </div>
             
-            <div id="tab-2-content" className="menu__content__item md:ml-8 md:w-full">
+            {/* <div id="tab-2-content" className="menu__content__item md:ml-8 md:w-full">
               <div className="menu__item pasta" id="pasta-1">
                 <a href="javascript:void(0)" className="img-food"><img src="/pasta2_01-300x300.webp" alt="" /></a>
                 <div className="menu__item__text">
@@ -113,7 +117,7 @@ const Menu = () => {
                   <div className="tns-nav-buttons" data-nav="0" aria-controls="tns1"><span></span></div>
                   <div className="tns-nav-buttons" data-nav="1" aria-controls="tns1"><span></span></div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

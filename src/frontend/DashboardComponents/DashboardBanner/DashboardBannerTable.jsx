@@ -7,6 +7,7 @@ const DashboardBannerTable = () => {
             <thead>
                 <th className="border-2 bg-amber-200" colSpan={0.5}>#</th>
                 <th className="border-2 bg-amber-200" colSpan={2}>Name</th>
+                <th className="border-2 bg-amber-200" colSpan={2}>Status</th>
                 <th className="border-2 bg-amber-200" colSpan={2}>Action</th>
             </thead>
             <tbody>

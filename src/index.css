@@ -56,7 +56,7 @@ body {
     @apply lg:text-primary lg:cursor-pointer;
 }
 
-    .burgir {
+.burgir {
     @apply transition-all ease-in-out duration-500
     md:hidden;
     span {

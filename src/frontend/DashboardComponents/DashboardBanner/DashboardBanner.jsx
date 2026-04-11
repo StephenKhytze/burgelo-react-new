@@ -1,6 +1,7 @@
 import React from 'react'
 import { NavLink } from 'react-router'
 import DashboardBannerTable from './DashboardBannerTable'
+import Navigation from '../Navigation'
 
 const DashboardBanner = () => {
   return (    
@@ -15,22 +16,7 @@ const DashboardBanner = () => {
                     </div>
                 </div>
             </header>
-            <div className="navigation_d bg-gray-500 fixed w-50 h-screen top-25">
-                <div className="container">
-                    <ul className="flex flex-col text-center text-white font-medium text-xl">
-                        <li>
-                            <NavLink to="/dashboard" end>
-                                Header
-                            </NavLink>
-                        </li>
-                        <li>
-                            <NavLink to="/dashboard/banner" end>
-                                Banner
-                            </NavLink>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+            <Navigation />
         </div>
         <div className="fixed left-75 top-30">
             <div className="flex justify-between align-center">
